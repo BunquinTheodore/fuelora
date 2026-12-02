@@ -1,0 +1,8 @@
+{
+  "name": "fuelora",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Fuelora: protein drinks, healthy waffles and meal prep at Xtreme Gym, San Jose del Monte.",
+  "scripts": { "dev": "node server.cjs", "build": "node build.cjs" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
